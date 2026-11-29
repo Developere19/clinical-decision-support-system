@@ -85,7 +85,7 @@ Evaluation will discuss limitations, including simplified rules, illustrative li
 
 | **Team Member** | **Planned Responsibilities** |
 | --- | --- |
-| Hamza Zeeshan | GitHub management, knowledge-base development, IF-THEN rules, forward chaining, knowledge-base validation, system integration, Bayesian configuration and integration, CLI integration and end-to-end testing. |
-| Mohammed Younis | Bayesian ranking module, command-line interface, explanation mechanism, evaluation framework and automated testing. |
+| Hamza Zeeshan |  knowledge-base development, IF-THEN rules, forward chaining, knowledge-base validation, system integration, Bayesian configuration and integration, CLI integration  |
+| Mohammed Younis | Bayesian ranking module, command-line interface, explanation mechanism, evaluation framework and automated testing and end to end testing. |
 
 Both team members will contribute to system design, debugging, documentation, evaluation and the final presentation.
