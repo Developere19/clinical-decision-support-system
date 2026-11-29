@@ -228,8 +228,8 @@ The [Technical Report](docs/report.md) provides detailed information about probl
 
 | **Team Member** | **Responsibilities and Contributions** |
 | --- | --- |
-| Hamza Zeeshan | GitHub management, knowledge-base development, IF-THEN rules, forward chaining, knowledge-base validation, system integration, Bayesian configuration and integration, CLI integration and end-to-end testing. |
-| Mohammed Younis | Bayesian ranking module, command-line interface, explanation mechanism, evaluation framework and automated testing. |
+| Hamza Zeeshan |  knowledge-base development, IF-THEN rules, forward chaining, knowledge-base validation, system integration, Bayesian configuration and integration, CLI integration. |
+| Mohammed Younis |  Bayesian ranking module, command-line interface, explanation mechanism, evaluation framework and automated testing and end to end testing. |
 
 Both team members contributed to system design, debugging, documentation, evaluation and testing.
 
